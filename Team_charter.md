@@ -22,7 +22,7 @@ We will help and support each other.
 
 ## Git
 
-- As there are only 3 of us and we have chosen not to have a team lead, each PR will need the review of both the other team members unless otherwise agreed by all three members
+- As there are only 4 of us and we have chosen not to have a team lead, each PR will need the review of both the other team members unless otherwise agreed by all three members
 
 ## Product
 
